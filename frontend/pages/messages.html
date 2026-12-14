@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Messages | Kegeberew</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/messages.css">
+</head>
+
+<body>
+
+    <nav>
+        <div>
+            <a href="../index.html">KEGEBEREW</a>
+        </div>
+
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+
+        <div>
+            <a href="cart.html">Cart</a>
+        </div>
+    </nav>
+
+    <main class="messages-section">
+        <header class="messages-header">
+            <h1>Marketplace Messages</h1>
+            <p>Coordinate bulk quantities, delivery spots, and harvest details between buyers and sellers.</p>
+        </header>
+
+        <div class="messages-layout">
+            <aside class="threads-panel">
+                <h2>Conversations</h2>
+                <div class="thread-list" id="threadsList">
+                    <button type="button" class="thread-item active">
+                        <span class="thread-partner">Alemayehu T. (Farmer)</span>
+                        <span class="thread-product">Topic: Highland Red Teff</span>
+                        <span class="thread-preview">Yes, 25 quintals are packed and ready.</span>
+                    </button>
+
+                    <button type="button" class="thread-item">
+                        <span class="thread-partner">Selamawit B. (Farmer)</span>
+                        <span class="thread-product">Topic: Export-Grade Avocados</span>
+                        <span class="thread-preview">Can you share your target pickup date?</span>
+                    </button>
+                </div>
+            </aside>
+
+            <section class="chat-panel">
+                <header class="chat-header">
+                    <h2 id="activePartnerName">Alemayehu T. (Farmer)</h2>
+                    <span id="activeProductTopic">Product: Highland Red Teff</span>
+                </header>
+
+                <div class="chat-messages" id="chatMessages">
+                    <div class="message-bubble message-outgoing">
+                        <p>Hello Alemayehu, do you have 25 quintals of red teff available this week?</p>
+                        <span class="message-time">Today · 09:15 AM</span>
+                    </div>
+
+                    <div class="message-bubble message-incoming">
+                        <p>Yes, 25 quintals are packed and ready. Price stays at 6,200 ETB per quintal.</p>
+                        <span class="message-time">Today · 09:22 AM</span>
+                    </div>
+                </div>
+
+                <form class="chat-composer" id="messageForm">
+                    <input type="text" id="messageInput" placeholder="Write a message..." required>
+                    <button type="submit" class="btn">Send</button>
+                </form>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>Kegeberew</p>
+        <p>&copy; 2026 Kegeberew. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

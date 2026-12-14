@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard | Kegeberew</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/admin.css">
+</head>
+
+<body>
+
+    <nav>
+        <div>
+            <a href="../index.html">KEGEBEREW</a>
+        </div>
+
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+
+        <div>
+            <a href="cart.html">Cart</a>
+        </div>
+    </nav>
+
+    <main class="admin-section">
+        <header class="admin-header">
+            <h1>Admin Moderation Dashboard</h1>
+            <p>Review farmer product submissions, approve fair listings, and monitor marketplace activity.</p>
+        </header>
+
+        <section class="admin-stats-grid" aria-label="Marketplace Overview">
+            <div class="admin-stat-card alert">
+                <span class="stat-title">Pending Approvals</span>
+                <div class="stat-number" id="pendingCount">2</div>
+                <span class="stat-subtext">Products waiting for review</span>
+            </div>
+
+            <div class="admin-stat-card">
+                <span class="stat-title">Approved Products</span>
+                <div class="stat-number" id="approvedCount">5</div>
+                <span class="stat-subtext">Live in trader catalog</span>
+            </div>
+
+            <div class="admin-stat-card">
+                <span class="stat-title">Registered Accounts</span>
+                <div class="stat-number" id="usersCount">18</div>
+                <span class="stat-subtext">Farmers &amp; traders</span>
+            </div>
+
+            <div class="admin-stat-card">
+                <span class="stat-title">Catalog Value</span>
+                <div class="stat-number" id="catalogValue">482,500 ETB</div>
+                <span class="stat-subtext">Approved inventory total</span>
+            </div>
+        </section>
+
+        <section class="admin-card">
+            <h2>Pending Product Submissions</h2>
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Farmer</th>
+                        <th>Category</th>
+                        <th>Price &amp; Stock</th>
+                        <th>Status</th>
+                        <th>Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="pendingProductsBody">
+                    <tr>
+                        <td><strong>Fresh Farm Milk</strong></td>
+                        <td>Tigist H.</td>
+                        <td>Dairy</td>
+                        <td>65 ETB / liter (140 liter)</td>
+                        <td><span class="admin-badge badge-pending">Pending</span></td>
+                        <td>
+                            <div class="action-group">
+                                <button type="button" class="approve-btn">Approve</button>
+                                <button type="button" class="reject-btn">Reject</button>
+                            </div>
+                        </td>
+                    </tr>
+                    <tr>
+                        <td><strong>White Teff</strong></td>
+                        <td>Alemayehu T.</td>
+                        <td>Grains</td>
+                        <td>6,800 ETB / quintal (15 quintal)</td>
+                        <td><span class="admin-badge badge-pending">Pending</span></td>
+                        <td>
+                            <div class="action-group">
+                                <button type="button" class="approve-btn">Approve</button>
+                                <button type="button" class="reject-btn">Reject</button>
+                            </div>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="admin-card">
+            <h2>Approved Marketplace Products</h2>
+            <table class="admin-table">
+                <thead>
+                    <tr>
+                        <th>Product</th>
+                        <th>Farmer</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Stock</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody id="approvedProductsBody">
+                    <tr>
+                        <td><strong>Highland Red Teff</strong></td>
+                        <td>Alemayehu T.</td>
+                        <td>Grains</td>
+                        <td>6,200 ETB / quintal</td>
+                        <td>45 quintal</td>
+                        <td><span class="admin-badge badge-approved">Approved</span></td>
+                    </tr>
+                    <tr>
+                        <td><strong>Export-Grade Avocados</strong></td>
+                        <td>Selamawit B.</td>
+                        <td>Fruits</td>
+                        <td>85 ETB / kg</td>
+                        <td>600 kg</td>
+                        <td><span class="admin-badge badge-approved">Approved</span></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Kegeberew</p>
+        <p>&copy; 2026 Kegeberew. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
