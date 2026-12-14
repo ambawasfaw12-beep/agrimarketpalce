@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seller Dashboard | Kegeberew</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/seller.css">
+</head>
+
+<body>
+
+    <nav>
+        <div>
+            <a href="../index.html">KEGEBEREW</a>
+        </div>
+
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+
+        <div>
+            <a href="cart.html">Cart</a>
+        </div>
+    </nav>
+
+    <main class="seller-section">
+        <header class="seller-header">
+            <h1>Seller Dashboard</h1>
+            <p>Manage your harvest listings and track your total potential gain across approved and pending stock.</p>
+        </header>
+        
+        <section class="gain-grid" aria-label="Farmer Gain Summary">
+            <div class="gain-card highlight">
+                <span class="gain-label">Total Potential Gain</span>
+                <div class="gain-value" id="totalPotentialGain">288,100 ETB</div>
+                <span class="gain-note">Combined value of all listed stock</span>
+            </div>
+
+            <div class="gain-card">
+                <span class="gain-label">Approved Stock Value</span>
+                <div class="gain-value" id="approvedGain">279,000 ETB</div>
+                <span class="gain-note">Live &amp; visible to traders</span>
+            </div>
+
+            <div class="gain-card">
+                <span class="gain-label">Pending Approval Value</span>
+                <div class="gain-value" id="pendingGain">9,100 ETB</div>
+                <span class="gain-note">Awaiting admin verification</span>
+            </div>
+        </section>
+
+        <div class="seller-layout">
+            <section class="seller-form-card">
+                <h2>Add New Product</h2>
+                <form id="addProductForm">
+                    <div class="seller-field">
+                        <label for="prodName">Product Name</label>
+                        <input type="text" id="prodName" placeholder="e.g. White Teff" required>
+                    </div>
+
+                    <div class="form-row-2">
+                        <div class="seller-field">
+                            <label for="prodCategory">Category</label>
+                            <select id="prodCategory" required>
+                                <option value="Vegetables">Vegetables</option>
+                                <option value="Fruits">Fruits</option>
+                                <option value="Grains">Grains</option>
+                                <option value="Livestock">Livestock</option>
+                                <option value="Dairy">Dairy</option>
+                            </select>
+                        </div>
+
+                        <div class="seller-field">
+                            <label for="prodUnit">Unit</label>
+                            <select id="prodUnit" required>
+                                <option value="quintal">Quintal</option>
+                                <option value="kg">Kilogram (kg)</option>
+                                <option value="head">Head (Livestock)</option>
+                                <option value="liter">Liter</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="form-row-2">
+                        <div class="seller-field">
+                            <label for="prodPrice">Price (ETB per unit)</label>
+                            <input type="number" id="prodPrice" placeholder="e.g. 6800" min="1" required>
+                        </div>
+
+                        <div class="seller-field">
+                            <label for="prodQty">Available Quantity</label>
+                            <input type="number" id="prodQty" placeholder="e.g. 25" min="1" required>
+                        </div>
+                    </div>
+
+                    <div class="seller-field">
+                        <label for="prodDesc">Description</label>
+                        <textarea id="prodDesc" placeholder="Share harvest details, quality, or location..."></textarea>
+                    </div>
+
+                    <div class="preview-gain-box">
+                        <span>Estimated Listing Gain:</span>
+                        <strong id="estimatedListingGain">0 ETB</strong>
+                    </div>
+
+                    <button type="submit" class="btn seller-submit">Submit for Approval</button>
+                </form>
+            </section>
+
+            <section class="seller-table-card">
+                <h2>My Product Listings &amp; Gains</h2>
+                <table class="listings-table">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Category</th>
+                            <th>Unit Price</th>
+                            <th>Stock</th>
+                            <th>Total Gain</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody id="sellerProductsBody">
+                        <tr>
+                            <td><strong>Highland Red Teff</strong></td>
+                            <td>Grains</td>
+                            <td>6,200 ETB / quintal</td>
+                            <td>45 quintal</td>
+                            <td class="item-gain">279,000 ETB</td>
+                            <td><span class="status-badge status-approved">Approved</span></td>
+                        </tr>
+                        <tr>
+                            <td><strong>Fresh Farm Milk</strong></td>
+                            <td>Dairy</td>
+                            <td>65 ETB / liter</td>
+                            <td>140 liter</td>
+                            <td class="item-gain">9,100 ETB</td>
+                            <td><span class="status-badge status-pending">Pending</span></td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>Kegeberew</p>
+        <p>&copy; 2026 Kegeberew. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>

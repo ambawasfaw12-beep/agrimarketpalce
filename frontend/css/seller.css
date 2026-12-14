@@ -1,0 +1,290 @@
+.seller-section {
+    padding: 52px 6% 88px;
+    max-width: 1240px;
+    margin: 0 auto;
+}
+
+.seller-header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-bottom: 28px;
+}
+
+.seller-header h1 {
+    font-size: 2.25rem;
+    font-weight: 800;
+    color: var(--primary-dark);
+    letter-spacing: -0.4px;
+}
+
+.seller-header p {
+    color: var(--text-muted);
+    font-size: 1rem;
+}
+
+.gain-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    margin-bottom: 34px;
+}
+
+.gain-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 22px 24px;
+    box-shadow: var(--shadow-sm);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.gain-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+}
+
+.gain-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: var(--primary);
+}
+
+.gain-card.highlight {
+    background: linear-gradient(135deg, var(--primary-dark) 0%, var(--primary) 100%);
+    color: #ffffff;
+    border-color: transparent;
+}
+
+.gain-card.highlight::before {
+    background: var(--accent);
+}
+
+.gain-label {
+    display: block;
+    font-size: 0.82rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.7px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+}
+
+.gain-card.highlight .gain-label {
+    color: #bbf7d0;
+}
+
+.gain-value {
+    font-size: 1.75rem;
+    font-weight: 900;
+    color: var(--primary-dark);
+    line-height: 1.2;
+    margin-bottom: 6px;
+}
+
+.gain-card.highlight .gain-value {
+    color: #ffffff;
+}
+
+.gain-note {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+}
+
+.gain-card.highlight .gain-note {
+    color: #fde68a;
+    font-weight: 600;
+}
+
+.seller-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 30px;
+    align-items: start;
+}
+
+.seller-form-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+    box-shadow: var(--shadow-md);
+}
+
+.seller-form-card h2 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--primary-dark);
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.form-row-2 {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 14px;
+}
+
+.seller-field {
+    margin-bottom: 16px;
+}
+
+.seller-field label {
+    display: block;
+    font-size: 0.88rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 6px;
+}
+
+.seller-field input,
+.seller-field select,
+.seller-field textarea {
+    width: 100%;
+    padding: 11px 14px;
+    font-size: 0.96rem;
+    font-family: inherit;
+    color: var(--text-main);
+    background: var(--bg-page);
+    border: 1.5px solid var(--border-subtle);
+    border-radius: 10px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.seller-field textarea {
+    min-height: 86px;
+    resize: vertical;
+}
+
+.seller-field input:focus,
+.seller-field select:focus,
+.seller-field textarea:focus {
+    outline: none;
+    background: var(--bg-surface);
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(22, 101, 52, 0.12);
+}
+
+.preview-gain-box {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: var(--bg-tint);
+    border: 1px solid #bbf7d0;
+    border-radius: 10px;
+    padding: 12px 14px;
+    margin-bottom: 16px;
+    font-size: 0.92rem;
+}
+
+.preview-gain-box span {
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.preview-gain-box strong {
+    color: var(--primary-dark);
+    font-size: 1.05rem;
+    font-weight: 800;
+}
+
+.seller-submit {
+    width: 100%;
+}
+
+.seller-table-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+    box-shadow: var(--shadow-sm);
+    overflow-x: auto;
+}
+
+.seller-table-card h2 {
+    font-size: 1.35rem;
+    font-weight: 800;
+    color: var(--primary-dark);
+    margin-bottom: 20px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border-subtle);
+}
+
+.listings-table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 640px;
+}
+
+.listings-table th,
+.listings-table td {
+    padding: 14px 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--border-subtle);
+    font-size: 0.94rem;
+}
+
+.listings-table th {
+    font-size: 0.78rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: var(--text-muted);
+    background: var(--bg-page);
+}
+
+.listings-table tbody tr {
+    transition: background-color 0.2s ease;
+}
+
+.listings-table tbody tr:hover {
+    background-color: #f8fafc;
+}
+
+.listings-table tr:last-child td {
+    border-bottom: none;
+}
+
+.item-gain {
+    font-weight: 800;
+    color: var(--primary-dark);
+}
+
+.status-badge {
+    display: inline-block;
+    padding: 4px 10px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 800;
+}
+
+.status-approved {
+    background: var(--bg-tint);
+    color: var(--primary-dark);
+    border: 1px solid #bbf7d0;
+}
+
+.status-pending {
+    background: #fffbeb;
+    color: #b45309;
+    border: 1px solid #fef3c7;
+}
+
+@media (min-width: 540px) {
+    .form-row-2 {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+@media (min-width: 920px) {
+    .seller-layout {
+        grid-template-columns: 1fr 1.6fr;
+    }
+}
