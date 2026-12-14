@@ -1,0 +1,112 @@
+.register-page {
+    min-height: calc(100vh - 74px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 5%;
+    background:
+        radial-gradient(circle at 12% 20%, rgba(34, 197, 94, 0.12), transparent 40%),
+        radial-gradient(circle at 88% 80%, rgba(245, 158, 11, 0.12), transparent 40%),
+        var(--bg-page);
+}
+
+.register-card {
+    width: 100%;
+    max-width: 460px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 40px 34px;
+    box-shadow: var(--shadow-md);
+}
+
+.register-card h1 {
+    font-size: 1.9rem;
+    font-weight: 800;
+    color: var(--primary-dark);
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.register-subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 28px;
+}
+
+.form-field {
+    margin-bottom: 18px;
+}
+
+.form-field label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 7px;
+}
+
+.form-field input,
+.form-field select {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 1rem;
+    font-family: inherit;
+    color: var(--text-main);
+    background: var(--bg-page);
+    border: 1.5px solid var(--border-subtle);
+    border-radius: 10px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.form-field input:focus,
+.form-field select:focus {
+    outline: none;
+    background: var(--bg-surface);
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(22, 101, 52, 0.14);
+}
+
+.register-submit {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.register-error {
+    display: none;
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+    border-radius: 10px;
+    padding: 11px 14px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.register-footer-link {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 0.92rem;
+    color: var(--text-muted);
+}
+
+.register-footer-link a {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.register-footer-link a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .register-card {
+        padding: 30px 22px;
+    }
+
+    .register-card h1 {
+        font-size: 1.6rem;
+    }
+}

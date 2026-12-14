@@ -51,7 +51,6 @@ img {
     display: block;
 }
 
-/* ================= GLASSMORPHISM NAVBAR ================= */
 nav {
     background: rgba(20, 83, 45, 0.92);
     backdrop-filter: blur(12px);
@@ -70,7 +69,6 @@ nav {
     box-shadow: 0 4px 20px rgba(0, 0, 0, 0.12);
 }
 
-/* Brand Logo */
 nav div:first-child a {
     font-size: 1.45rem;
     font-weight: 800;
@@ -91,7 +89,6 @@ nav div:first-child a::before {
     box-shadow: 0 0 10px var(--accent);
 }
 
-/* Nav Links with Animated Underline */
 nav ul {
     display: flex;
     gap: 32px;
@@ -125,7 +122,6 @@ nav ul li a:hover::after {
     width: 100%;
 }
 
-/* Cart Pill Button */
 nav div:last-child a {
     background: var(--accent);
     color: #0f172a;
@@ -144,7 +140,6 @@ nav div:last-child a:hover {
     box-shadow: 0 6px 16px rgba(245, 158, 11, 0.45);
 }
 
-/* ================= BUTTONS ================= */
 .btn {
     display: inline-flex;
     align-items: center;
@@ -184,7 +179,6 @@ nav div:last-child a:hover {
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
 }
 
-/* ================= HERO SECTION ================= */
 .hero {
     position: relative;
     background: 
@@ -198,7 +192,6 @@ nav div:last-child a:hover {
     overflow: hidden;
 }
 
-/* Subtle decorative grid pattern overlay */
 .hero::before {
     content: "";
     position: absolute;
@@ -234,7 +227,6 @@ nav div:last-child a:hover {
     flex-wrap: wrap;
 }
 
-/* ================= SECTIONS GENERAL ================= */
 section {
     padding: 80px 6%;
     max-width: 1240px;
@@ -261,7 +253,6 @@ section h2::after {
     border-radius: 99px;
 }
 
-/* ================= CATEGORIES ================= */
 .category-list {
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
@@ -314,7 +305,6 @@ section h2::after {
     font-size: 0.95rem;
 }
 
-/* ================= HOW IT WORKS ================= */
 .how-it-works {
     background: linear-gradient(180deg, var(--bg-tint) 0%, #e6f7ec 100%);
     max-width: 100%;
@@ -356,7 +346,6 @@ section h2::after {
     border-bottom: 2px solid var(--bg-tint);
 }
 
-/* Custom Styled Numbered List */
 .step ol {
     list-style: none;
     counter-reset: step-counter;
@@ -398,7 +387,6 @@ section h2::after {
     justify-content: center;
 }
 
-/* ================= FOOTER ================= */
 footer {
     background: #0f291a;
     color: #cbd5e1;
@@ -420,7 +408,6 @@ footer p:last-child {
     color: #94a3b8;
 }
 
-/* ================= RESPONSIVE ================= */
 @media (min-width: 768px) {
     .hero h1 {
         font-size: 3.6rem;

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register | Kegeberew</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/register.css">
+</head>
+
+<body>
+
+    <nav>
+        <div>
+            <a href="../index.html">KEGEBEREW</a>
+        </div>
+
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+
+        <div>
+            <a href="cart.html">Cart</a>
+        </div>
+    </nav>
+
+    <main class="register-page">
+        <div class="register-card">
+            <h1>Create Account</h1>
+            <p class="register-subtitle">Register as a Seller (Farmer) or Buyer (Trader)</p>
+
+            <div id="registerError" class="register-error"></div>
+
+            <form id="registerForm">
+                <div class="form-field">
+                    <label for="fullName">Full Name</label>
+                    <input type="text" id="fullName" placeholder="Enter your full name" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" placeholder="you@example.com" required>
+                </div>
+
+                <div class="form-field">
+                    <label for="role">Account Role</label>
+                    <select id="role" required>
+                        <option value="buyer">Buyer (Trader)</option>
+                        <option value="seller">Seller (Farmer)</option>
+                    </select>
+                </div>
+
+                <div class="form-field">
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="At least 6 characters" minlength="6" required>
+                </div>
+
+                <button type="submit" class="btn register-submit">Create Account</button>
+            </form>
+
+            <p class="register-footer-link">
+                Already registered? <a href="login.html">Sign in</a>
+            </p>
+        </div>
+    </main>
+
+    <footer>
+        <p>Kegeberew</p>
+        <p>&copy; 2026 Kegeberew. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/auth.js"></script>
+</body>
+
+</html>
