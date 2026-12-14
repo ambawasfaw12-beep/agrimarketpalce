@@ -1,0 +1,110 @@
+.login-page {
+    min-height: calc(100vh - 74px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 5%;
+    background:
+        radial-gradient(circle at 15% 25%, rgba(34, 197, 94, 0.12), transparent 40%),
+        radial-gradient(circle at 85% 75%, rgba(245, 158, 11, 0.12), transparent 40%),
+        var(--bg-page);
+}
+
+.login-card {
+    width: 100%;
+    max-width: 440px;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-subtle);
+    border-radius: var(--radius-lg);
+    padding: 40px 34px;
+    box-shadow: var(--shadow-md);
+}
+
+.login-card h1 {
+    font-size: 1.9rem;
+    font-weight: 800;
+    color: var(--primary-dark);
+    text-align: center;
+    margin-bottom: 8px;
+}
+
+.login-subtitle {
+    text-align: center;
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 28px;
+}
+
+.form-field {
+    margin-bottom: 18px;
+}
+
+.form-field label {
+    display: block;
+    font-size: 0.9rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 7px;
+}
+
+.form-field input {
+    width: 100%;
+    padding: 12px 14px;
+    font-size: 1rem;
+    font-family: inherit;
+    color: var(--text-main);
+    background: var(--bg-page);
+    border: 1.5px solid var(--border-subtle);
+    border-radius: 10px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+}
+
+.form-field input:focus {
+    outline: none;
+    background: var(--bg-surface);
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(22, 101, 52, 0.14);
+}
+
+.login-submit {
+    width: 100%;
+    margin-top: 8px;
+}
+
+.login-error {
+    display: none;
+    background: #fef2f2;
+    color: #b91c1c;
+    border: 1px solid #fecaca;
+    border-radius: 10px;
+    padding: 11px 14px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+.login-footer-link {
+    text-align: center;
+    margin-top: 22px;
+    font-size: 0.92rem;
+    color: var(--text-muted);
+}
+
+.login-footer-link a {
+    color: var(--primary);
+    font-weight: 700;
+}
+
+.login-footer-link a:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 480px) {
+    .login-card {
+        padding: 30px 22px;
+    }
+
+    .login-card h1 {
+        font-size: 1.6rem;
+    }
+}
