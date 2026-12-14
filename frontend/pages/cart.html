@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart | Kegeberew</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/cart.css">
+</head>
+
+<body>
+
+    <nav>
+        <div>
+            <a href="../index.html">KEGEBEREW</a>
+        </div>
+
+        <ul>
+            <li><a href="../index.html">Home</a></li>
+            <li><a href="products.html">Products</a></li>
+            <li><a href="../index.html#about">About</a></li>
+            <li><a href="login.html">Login</a></li>
+            <li><a href="register.html">Register</a></li>
+        </ul>
+
+        <div>
+            <a href="cart.html">Cart</a>
+        </div>
+    </nav>
+
+    <main class="cart-section">
+        <h1>Trader Cart</h1>
+        <p class="cart-subtitle">Review your selected agricultural produce before placing an order.</p>
+
+        <div class="cart-layout">
+            <div class="cart-items-box" id="cartItemsContainer">
+                <div class="cart-item">
+                    <div class="cart-item-info">
+                        <h2>Highland Red Teff</h2>
+                        <p>6,200 ETB / quintal · Farmer: Alemayehu T.</p>
+                    </div>
+                    <div class="cart-item-controls">
+                        <input type="number" class="cart-qty" value="2" min="1"
+                            aria-label="Quantity for Highland Red Teff">
+                        <span class="cart-subtotal">12,400 ETB</span>
+                        <button type="button" class="remove-btn">Remove</button>
+                    </div>
+                </div>
+
+                <div class="cart-item">
+                    <div class="cart-item-info">
+                        <h2>Export-Grade Avocados</h2>
+                        <p>85 ETB / kg · Farmer: Selamawit B.</p>
+                    </div>
+                    <div class="cart-item-controls">
+                        <input type="number" class="cart-qty" value="50" min="1"
+                            aria-label="Quantity for Export-Grade Avocados">
+                        <span class="cart-subtotal">4,250 ETB</span>
+                        <button type="button" class="remove-btn">Remove</button>
+                    </div>
+                </div>
+            </div>
+
+            <aside class="cart-summary">
+                <h2>Order Summary</h2>
+                <div class="summary-row">
+                    <span>Items Subtotal</span>
+                    <span id="cartSubtotal">16,650 ETB</span>
+                </div>
+                <div class="summary-row">
+                    <span>Platform Fee</span>
+                    <span>0 ETB</span>
+                </div>
+                <div class="summary-row total">
+                    <span>Estimated Total</span>
+                    <span id="cartTotal">16,650 ETB</span>
+                </div>
+                <button type="button" id="placeOrderBtn" class="btn checkout-btn">Place Order</button>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>Kegeberew</p>
+        <p>&copy; 2026 Kegeberew. All rights reserved.</p>
+    </footer>
+
+</body>
+
+</html>
