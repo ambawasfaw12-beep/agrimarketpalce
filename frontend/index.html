@@ -44,27 +44,36 @@
         <section class="categories">
             <h2>Our Categories</h2>
             <div class="category-list">
-                <div class="category-card">
+                <div class="category-card" data-category="Vegetables">
                     <h3>Vegetables</h3>
                     <p>Fresh vegetables directly from farmers</p>
                 </div>
-                <div class="category-card">
+                <div class="category-card" data-category="Fruits">
                     <h3>Fruits</h3>
                     <p>Seasonal and high quality fruits</p>
                 </div>
-                <div class="category-card">
+                <div class="category-card" data-category="Grains">
                     <h3>Grains</h3>
                     <p>Wheat, teff, maize and more</p>
                 </div>
-                <div class="category-card">
+                <div class="category-card" data-category="Livestock">
                     <h3>Livestock</h3>
                     <p>Cattle, sheep, goats and poultry</p>
                 </div>
-                <div class="category-card">
+                <div class="category-card" data-category="Dairy">
                     <h3>Dairy</h3>
                     <p>Milk, butter, cheese and yogurt</p>
                 </div>
             </div>
+        </section>
+
+        <section class="featured-produce">
+            <div class="section-header">
+                <h2>Available Produce</h2>
+                <button type="button" id="reset-category-btn">All Categories</button>
+            </div>
+            <p id="listings-status">Loading available produce...</p>
+            <div id="featured-listings" class="listings-grid"></div>
         </section>
 
         <section class="how-it-works">
@@ -93,15 +102,15 @@
             </div>
         </section>
 
-                <section id="about" class="about-section">
+        <section id="about" class="about-section">
             <h2>About Kegeberew</h2>
             <div class="about-container">
                 <div class="about-text">
                     <span class="about-badge">Our Mission</span>
                     <h3>Empowering Local Farmers & Connecting Markets Directly</h3>
                     <p>
-                        Kegeberew was built to eliminate unfair middleman markups in agricultural trade. 
-                        We give smallholder farmers a direct digital storefront to list their harvests 
+                        Kegeberew was built to eliminate unfair middleman markups in agricultural trade.
+                        We give smallholder farmers a direct digital storefront to list their harvests
                         at fair market prices, while helping traders source fresh, verified produce in bulk.
                     </p>
                     <div class="about-stats">
@@ -130,6 +139,7 @@
         <p>&copy; 2026 Kegeberew. All rights reserved.</p>
     </footer>
 
+    <script src="js/main.js"></script>
 </body>
 
 </html>
